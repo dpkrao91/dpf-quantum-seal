@@ -8,18 +8,17 @@ This repository holds the code, experiments, results and manuscript sources for 
 
 > **Quantum Seal: A Tamper-Destroying Capture System for Deepfake Prevention with Registry-Gated Keys and Image-Bound Quantum Circuits**
 > Deepak Yadav\*, Nitu Yadav, Savita Sheoran
-> (*International Journal of Intelligent Systems*, Wiley). Source: [`paper/ijis/`](paper/ijis/); the seal system (v1, v2) and its tamper evaluation, Experiments 6-14. An earlier version prepared for *Advanced Intelligent Systems* is in [`paper/aisy/`](paper/aisy/).
+> (submitted to the *International Journal of Intelligent Systems*, Wiley). Source: [`paper/ijis/`](paper/ijis/); the seal system (v1, v2) and its tamper evaluation, Experiments 6-14.
 
 > **Image-bound quantum circuits and health-tested quantum randomness across noisy IBM processors for image provenance**
 > Savita Sheoran, Deepak Yadav\*, Nitu Yadav
 > (*npj Quantum Information*). Source: [`paper/npjqi/`](paper/npjqi/); the quantum study, Experiment 15: attestation on six IBM device models and four depths, predicted versus measured fidelity, register size (4-12 qubits), distinctness of ideal distributions, and entropy across devices.
 
-> **Quantum Seal: Tamper-Destroying Image Provenance with Image-Bound Quantum Circuits and Post-Quantum Signatures**
-> Nitu Yadav, Savita Sheoran, Deepak Yadav\*, Tabrej Khan, Mohammed Aman, Anton Satria Prabuwono
-> (\*corresponding author; Springer Nature manuscript, 2026). Source: [`paper/qseal/`](paper/qseal/)
-
 > **Implementation and Evaluation of a Multifaceted Deepfake Detection and Prevention Framework** (DPF)
-> the same authors, manuscript under review, 2026. The code is in `src/` (v1.2.0 results unchanged).
+> Nitu Yadav, Savita Sheoran, Deepak Yadav
+> (under consideration at *Signal, Image and Video Processing*, Springer). Source: [`paper/dpf/`](paper/dpf/); the code is in `src/` (v1.2.0 results unchanged).
+
+\* corresponding author. All three manuscripts are by the same three authors, Department of Computer Science and Engineering, Indira Gandhi University, Meerpur.
 
 ## What the Quantum Seal does
 
@@ -43,9 +42,9 @@ Otherwise it returns noise, wipes its buffer, can purge the file and raises an i
 
 What the quantum part is, honestly: the circuit is a verifiable binding descriptor that can be executed on IBM hardware, and the key can draw on quantum entropy. It is **not** a source of secrecy. A quantum *state* cannot be stored in an image file. See [`docs/QUANTUM_SEAL_FEASIBILITY.md`](docs/QUANTUM_SEAL_FEASIBILITY.md).
 
-![Quantum Seal architecture](paper/qseal/figures/fig_architecture.png)
+![Quantum Seal architecture](paper/figures/fig_overview.png)
 
-![One flipped bit destroys a sealed photo](paper/qseal/figures/fig_bitflip.png)
+![One flipped bit destroys a sealed photo](paper/figures/fig_bitflip.png)
 
 ## Quick start
 
@@ -168,11 +167,12 @@ The release results come from one Colab run (seed 2026, 4 frames per video, fram
 
 Experiments B and C need the benchmark photos, which are not redistributed: run `bash scripts/download_benchmarks.sh` (all are public GitHub mirrors; see `data/bench/README.md`). Experiment C checkpoints each photo and resumes after an interruption.
 
-Build the manuscript:
+Build the IJIS manuscript (the npj manuscript in `paper/npjqi/` builds the same way):
 
 ```bash
-cd paper/qseal
-pdflatex qseal_manuscript && bibtex qseal_manuscript && pdflatex qseal_manuscript && pdflatex qseal_manuscript
+cd paper/ijis
+pip install pybtex
+python make_refs.py && pdflatex manuscript && pdflatex manuscript
 ```
 
 ## Repository layout
@@ -196,10 +196,7 @@ dpf-quantum-seal/
 ├── paper/
 │   ├── ijis/                    # Quantum Seal manuscript (International Journal of Intelligent Systems)
 │   ├── npjqi/                   # Quantum study manuscript, Experiment 15 (npj Quantum Information)
-│   ├── aisy/                    # earlier version for Advanced Intelligent Systems
-│   ├── dpf/                     # DPF manuscript + supplementary (Scientific Reports, rev. 1), TikZ figure sources
-│   ├── qseal/                   # Quantum Seal manuscript (Springer Nature sn-jnl), bib, figures, TikZ sources
-│   ├── dpf-addendum/            # Experiments 6-8 as a section for the DPF manuscript
+│   ├── dpf/                     # DPF manuscript + supplementary (Signal, Image and Video Processing), TikZ figure sources
 │   └── figures/                 # generated experiment figures (PDF + PNG)
 ├── data/                        # synthetic generator; benchmark download notes
 ├── scripts/                     # benchmark downloader; FF++ subset downloader for Experiment D
@@ -221,4 +218,4 @@ GitHub also reads `CITATION.cff`.
 
 ## Licence and contact
 
-MIT licence (see `LICENSE`). The Springer Nature class `paper/qseal/sn-jnl.cls` and its `.bst` file are distributed under their own terms (LPPL). Questions: open an issue, or write to Deepak Yadav (deepak.cse.rs@igu.ac.in), Nitu Yadav (nitu.cse.rs@igu.ac.in) or Savita Sheoran (savita.sheoran@igu.ac.in).
+MIT licence (see `LICENSE`). The Wiley class `paper/ijis/USG.cls` and its style files are distributed under their own terms. Questions: open an issue, or write to Deepak Yadav (deepak.cse.rs@igu.ac.in), Nitu Yadav (nitu.cse.rs@igu.ac.in) or Savita Sheoran (savita.sheoran@igu.ac.in).

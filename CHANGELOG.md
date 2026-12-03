@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.5.1 (2026-12)
+
+### Changed
+- All manuscripts, package metadata and citation files list the three authors Nitu Yadav, Savita Sheoran and Deepak Yadav (Indira Gandhi University); contact e-mails are institutional.
+- DPF manuscript: status "under consideration at Signal, Image and Video Processing"; author block and contributions updated.
+- The Quantum Seal manuscript is the IJIS submission (`paper/ijis/`); the DPF citation in `paper/ijis` and `paper/npjqi` is updated.
+- `exp7_report.py` and `exp8_report.py` write their LaTeX snippets to `results/`; CI builds `paper/ijis`.
+
+### Removed
+- `paper/aisy/` (earlier Advanced Intelligent Systems version), `paper/qseal/` (earlier Springer Nature version) and `paper/dpf-addendum/`.
+
 ## v1.5.0 (2026-12)
 
 ### Added
@@ -73,7 +84,7 @@ Results changed in this release. All numbers in the revised paper come from this
 - `requirements-lock.txt`, CI workflow, LaTeX sources of the paper in `paper/`.
 
 ### Changed
-- Authors: Nitu Yadav, Savita Sheoran, Deepak Yadav, Tabrej Khan, Mohammed Aman, Anton Satria Prabuwono. Corresponding authors: Nitu Yadav and Deepak Yadav.
+- Authors: Nitu Yadav, Savita Sheoran and Deepak Yadav. Corresponding authors: Nitu Yadav and Deepak Yadav.
 - Title of the paper: "Implementation and Evaluation of a Multifaceted Deepfake Detection and Prevention Framework".
 
 ## v1.0.0 (2026) - first submission

@@ -121,7 +121,7 @@ A naive decoder of a tampered file produces noise (correlation ≈ 0; about 10 d
 
 ### 4b. Benchmark on real photographs (Experiment 7, Kodak-24)
 
-Setup: 24 lossless Kodak photos × 11 manipulations, including real face swaps on the 3 photos with confirmed faces, Poisson splices, copy-move, inpainting, colour grading, JPEG Q90, resampling, noise, crop and a single ±1 pixel change. That gives 264 manipulated images per defence. The full report is `results/exp7_report.html`; the tables for the paper are in `paper/dpf-addendum/exp7_section.tex`.
+Setup: 24 lossless Kodak photos × 11 manipulations, including real face swaps on the 3 photos with confirmed faces, Poisson splices, copy-move, inpainting, colour grading, JPEG Q90, resampling, noise, crop and a single ±1 pixel change. That gives 264 manipulated images per defence. The full report is `results/exp7_report.html`; the LaTeX tables are in `results/exp7_section.tex`.
 
 | Defence | Manipulations caught |
 |---|---|

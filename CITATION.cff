@@ -2,7 +2,7 @@ cff-version: 1.2.0
 title: "Quantum Seal: a tamper-destroying capture system for deepfake prevention"
 message: "If you use this software, please cite the paper below."
 type: software
-version: 1.5.0
+version: 1.5.1
 date-released: 2026-11-04
 license: MIT
 repository-code: "https://github.com/dpkrao91/dpf-quantum-seal"
@@ -34,4 +34,4 @@ preferred-citation:
     - {given-names: Nitu, family-names: Yadav}
     - {given-names: Savita, family-names: Sheoran}
   year: 2026
-  notes: "Manuscript submitted to Advanced Intelligent Systems (Wiley-VCH), 2026."
+  notes: "Manuscript submitted to International Journal of Intelligent Systems (Wiley), 2026."

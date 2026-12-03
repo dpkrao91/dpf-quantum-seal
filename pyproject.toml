@@ -4,18 +4,15 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "dpf"
-version = "1.5.0"
+version = "1.5.1"
 description = "Deepfake detection and prevention framework with the Quantum Seal: tamper-destroying image provenance with image-bound quantum circuits"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {file = "LICENSE"}
 authors = [
-    {name = "Nitu Yadav",     email = "niturao.2810@gmail.com"},
+    {name = "Nitu Yadav",     email = "nitu.cse.rs@igu.ac.in"},
     {name = "Savita Sheoran", email = "savita.sheoran@igu.ac.in"},
-    {name = "Deepak Yadav",   email = "dpkrao91@gmail.com"},
-    {name = "Tabrej Khan",    email = "tabrejmlkhan@gmail.com"},
-    {name = "Mohammed Aman",  email = "m.aman@ubt.edu.sa"},
-    {name = "Anton Satria Prabuwono", email = "anton.prabuwono@utp.edu.my"},
+    {name = "Deepak Yadav",   email = "deepak.cse.rs@igu.ac.in"},
 ]
 keywords = ["deepfake", "post-quantum-cryptography", "blockchain", "watermarking", "quantum-computing", "image-provenance", "all-or-nothing-transform", "reproducible-research"]
 classifiers = [
