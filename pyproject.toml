@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dpf"
+version = "1.5.0"
+description = "Deepfake detection and prevention framework with the Quantum Seal: tamper-destroying image provenance with image-bound quantum circuits"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [
+    {name = "Nitu Yadav",     email = "niturao.2810@gmail.com"},
+    {name = "Savita Sheoran", email = "savita.sheoran@igu.ac.in"},
+    {name = "Deepak Yadav",   email = "dpkrao91@gmail.com"},
+    {name = "Tabrej Khan",    email = "tabrejmlkhan@gmail.com"},
+    {name = "Mohammed Aman",  email = "m.aman@ubt.edu.sa"},
+    {name = "Anton Satria Prabuwono", email = "anton.prabuwono@utp.edu.my"},
+]
+keywords = ["deepfake", "post-quantum-cryptography", "blockchain", "watermarking", "quantum-computing", "image-provenance", "all-or-nothing-transform", "reproducible-research"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Security :: Cryptography",
+]
+
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "Pillow>=10.0",
+    "PyWavelets>=1.4",
+    "scikit-image>=0.21",
+    "scikit-learn>=1.3",
+    "cryptography>=41.0",
+    "pycryptodome>=3.18",
+    "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.4.0", "pytest-cov>=4.1.0"]
+plot = ["matplotlib>=3.7.0"]
+oqs  = ["liboqs-python>=0.10.0"]
+quantum = ["qiskit>=1.0", "qiskit-aer>=0.14", "qiskit-ibm-runtime>=0.20"]
+bench = ["opencv-python-headless>=4.8,<5", "matplotlib>=3.7.0"]
+
+[project.scripts]
+quantum-seal = "src.quantum_seal.__main__:main"
+
+[project.urls]
+Homepage      = "https://github.com/dpkrao91/dpf-quantum-seal"
+Repository    = "https://github.com/dpkrao91/dpf-quantum-seal"
+Documentation = "https://github.com/dpkrao91/dpf-quantum-seal/blob/main/README.md"
+"Bug Tracker" = "https://github.com/dpkrao91/dpf-quantum-seal/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*", "experiments*", "data*"]

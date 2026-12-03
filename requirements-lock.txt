@@ -1,0 +1,19 @@
+# Exact versions used to produce results/ (CPython 3.13.18, Ubuntu 24.04.5).
+# Install with:  pip install -r requirements-lock.txt
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+scikit-image==0.26.0
+PyWavelets==1.8.0
+cryptography==50.0.1
+Pillow==12.3.0
+pandas==3.0.5
+pycryptodome==4.2.0
+pytest==9.1.1
+
+# Added in v1.3.0 (Quantum Seal); versions used for results/exp6-8
+qiskit==2.6.1
+qiskit-aer==0.18.2
+qiskit-ibm-runtime==0.51.0
+opencv-python-headless==4.14.0.94
+matplotlib==3.11.2
