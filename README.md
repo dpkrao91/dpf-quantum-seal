@@ -212,7 +212,7 @@ dpf-quantum-seal/
 @misc{yadav2026qseal,
   title  = {Quantum Seal: A Tamper-Destroying Capture System for Deepfake Prevention with Registry-Gated Keys and Image-Bound Quantum Circuits},
   author = {Yadav, Deepak and Yadav, Nitu and Sheoran, Savita},
-  note   = {Manuscript submitted to Advanced Intelligent Systems, 2026. Code: https://github.com/dpkrao91/dpf-quantum-seal},
+  note   = {Manuscript submitted to International Journal of Intelligent Systems, 2026. Code: https://github.com/dpkrao91/dpf-quantum-seal},
   year   = {2026}
 }
 ```
