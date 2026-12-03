@@ -1,0 +1,12 @@
+call,algorithm,model_gas,evm_gas,difference_pct
+registerMedia+setStatus,RSA,501493,509141,1.50
+registerMedia with asset hash,RSA,495772,500409,0.93
+registerMedia+setStatus,ECDSA,433345,440749,1.68
+registerMedia with asset hash,ECDSA,427624,432017,1.02
+registerMedia+setStatus,Dilithium-5,3576437,3597791,0.59
+registerMedia with asset hash,Dilithium-5,3570728,3589071,0.51
+registerMedia+setStatus,Falcon-512,795353,804359,1.12
+registerMedia with asset hash,Falcon-512,789680,795675,0.75
+registerMedia+setStatus,SLH-DSA-128s,5882669,5914309,0.53
+registerMedia with asset hash,SLH-DSA-128s,5876960,5905589,0.48
+publishBatch (N=256),all,50453,51804,2.61

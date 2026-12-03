@@ -1,0 +1,7 @@
+dataset,method,frames,mean_changed_px_pct,seal_caught_pct,seal_ci,dpf_provenance_caught_pct,segment_destroyed_pct,auc_synthetic_detector,auc_synthetic_ci,auc_ffpp_trained_detector,auc_ffpp_trained_ci,tpr_at_0.5_ffpp_trained
+ffpp,Deepfakes,560,77.3,100.0,99.3-100,100.0,100.0,0.474,0.45-0.496,0.543,0.514-0.571,69.3
+ffpp,Face2Face,200,75.56,100.0,98.1-100,100.0,100.0,0.548,0.494-0.599,0.531,0.473-0.584,69.5
+ffpp,FaceShifter,560,80.25,100.0,99.3-100,100.0,100.0,0.492,0.476-0.507,0.586,0.565-0.609,75.9
+ffpp,FaceSwap,284,76.88,100.0,98.7-100,100.0,100.0,0.52,0.477-0.565,0.519,0.471-0.566,69.4
+ffpp,NeuralTextures,200,78.47,100.0,98.1-100,100.0,100.0,0.545,0.498-0.592,0.532,0.478-0.585,72.5
+celebdf,CelebDF,828,16.75,100.0,99.5-100,100.0,100.0,0.491,0.474-0.508,0.553,0.533-0.572,90.1

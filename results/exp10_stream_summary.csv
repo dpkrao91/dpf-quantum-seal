@@ -1,0 +1,7 @@
+anchor_every,attack,streams,authentic_streams_ok,earlier_segments_intact_pct,tampered_destroyed_pct,later_segments,later_destroyed,later_lax_max_corr,next_group_intact_pct,trailer_flagged_pct
+0,bit flip,90,90,100.0,100.0,397,397,0.0138,100.0,100.0
+0,S2 replace frame,90,90,100.0,100.0,397,397,0.0095,100.0,100.0
+0,drop segment,90,90,100.0,100.0,397,397,0.0092,100.0,100.0
+4,bit flip,90,90,100.0,100.0,140,140,0.0075,100.0,100.0
+4,S2 replace frame,90,90,100.0,100.0,140,140,0.0115,100.0,100.0
+4,drop segment,90,90,100.0,100.0,140,140,0.0093,100.0,100.0

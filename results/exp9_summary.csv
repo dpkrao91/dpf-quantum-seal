@@ -1,0 +1,4 @@
+dataset,videos,authentic_frames,deepfake_frames,seal_false_reject,seal_fr_ub95_pct,seal_false_accept,seal_fa_ub95_pct,bitflips,bitflips_missed,dpf_alg1_false_reject,dpf_alg1_fr_pct,dpf_alg1_fr_ci,dpf_hashfirst_false_reject,dpf_false_accept,dpf_hashfirst_false_accept,s2_sig_failed_pct,s2_circuit_failed_pct,median_seal_ms,median_open_ms
+ffpp,140,560,1804,0,0.534,0,0.166,2800,0,237,42.3,38.3-46.5,0,0,0,100.0,100.0,13.75,16.1
+celebdf,286,1144,828,0,0.262,0,0.361,5720,0,275,24.0,21.7-26.6,0,0,0,100.0,100.0,11.7,13.5
+ALL,426,1704,2632,0,0.176,0,0.114,8520,0,512,30.0,27.9-32.3,0,0,0,100.0,100.0,12.3,14.1

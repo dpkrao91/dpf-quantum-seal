@@ -1,0 +1,16 @@
+{
+  "raw_bits_per_source": 8388608,
+  "sequences_per_source": 8,
+  "drift_trials": 200,
+  "alarm_within_first_request_pct": 100.0,
+  "max_requests_before_alarm": 1,
+  "healthy_source_requests": 20000,
+  "healthy_source_false_alarms": 0,
+  "seals_with_quantum_label": 200,
+  "seals_opened": 200,
+  "distinct_keys": 200,
+  "header_label": "qiskit:brisbane-model hmin=0.812/bit health=ok cond=sha3-256",
+  "raw_bits_drawn_for_200_seals": 78800,
+  "seconds_for_200_seals": 167.8,
+  "note": "simulated sources are pseudo-random; hardware runs planned"
+}

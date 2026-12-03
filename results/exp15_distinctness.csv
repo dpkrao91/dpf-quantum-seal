@@ -1,0 +1,3 @@
+layers,photos,pairs,pair_tvd_min,pair_tvd_median,variant_tvd_min,variant_tvd_median,max_prob_median,collision_sum_median
+1,723,261003,0.1843,0.9551,0.4185,0.9531,0.1734,19.733
+4,723,261003,0.4094,0.5302,0.4428,0.5323,0.0279,2.2013

@@ -1,0 +1,15 @@
+{
+  "photos": 723,
+  "faces_confirmed": 26,
+  "workers": 2,
+  "seconds": 3438,
+  "seed": 2026,
+  "datasets": {
+    "kodak": 24,
+    "bsds500": 500,
+    "urban100": 100,
+    "sunhays80": 80,
+    "set14": 14,
+    "set5": 5
+  }
+}

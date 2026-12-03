@@ -1,0 +1,29 @@
+{
+  "devices": [
+    "FakeBrisbane",
+    "FakeSherbrooke",
+    "FakeKyiv",
+    "FakeTorino",
+    "FakeFez",
+    "FakeMarrakesh"
+  ],
+  "shots": 2048,
+  "photos": 50,
+  "layers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "qubits_part_b": [
+    4,
+    6,
+    8,
+    10,
+    12
+  ],
+  "photos_part_b": 30,
+  "transpilation": "routing restricted to the best line of n qubits, optimisation level 1",
+  "seconds": 1700,
+  "note": "noise models of IBM devices (qiskit-ibm-runtime fake backends); not hardware"
+}

@@ -1,0 +1,5 @@
+jpeg_quality,mean_bit_error_rate,hosts_recovered,hosts
+95,0.011,0,20
+90,0.206,0,20
+80,0.441,0,20
+70,0.480,0,20

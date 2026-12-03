@@ -1,0 +1,7 @@
+source,raw_bits,ones_fraction,max_qubit_bias,h_mcv_bit,h_markov_bit,h_mcv_byte_per_bit,h_worst_qubit,h_min_per_bit,h_used_derated,rct_alarms,apt_alarms,flagged,flag_reason,nist_raw_passed_of_48,conditioned_bits,nist_conditioned_passed_of_48,raw_bits_per_256bit_key,shots_per_key_8_qubits,est_qpu_s_per_key,seconds
+os-csprng,8388608,0.5,0.0008,0.9986,0.9992,0.9845,0.9977,0.9845,0.8861,0,0,0,,48,5931008,47,362,46,,1.1
+aer-ideal,8388608,0.4997,0.0008,0.998,0.9986,0.9848,0.9978,0.9848,0.8863,0,0,0,,47,5931008,48,362,46,2.011,3.6
+brisbane-model,8388608,0.4999,0.0009,0.9983,0.9989,0.9856,0.9973,0.9856,0.887,0,0,0,,46,5947392,48,361,46,2.011,10.3
+stuck-qubit,8388608,0.4409,0.473,0.8376,0.8548,0.8699,0.0395,0.8376,0.7538,0,0,1,qubit below 0.5 bit,0,5052416,48,425,54,2.014,10.5
+biased-60/40,8388608,0.6002,0.1008,0.7356,0.7371,0.7342,0.7351,0.7342,0.6607,0,0,0,,0,4427776,48,485,61,,0.8
+sticky-0.8,8388608,0.5001,0.0006,0.9983,0.3271,0.4048,0.9982,0.3271,0.2944,0,0,1,min-entropy below floor,14,1972224,47,1088,136,,0.6

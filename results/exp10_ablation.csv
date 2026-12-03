@@ -1,0 +1,31 @@
+construction,attack,n,lax_usable_pct,lax_shows_forgery_pct,strict_accepts_pct
+signed-plain,bit flip,723,100.0,0.0,0.0
+signed-plain,strip signature,723,100.0,0.0,0.0
+signed-plain,replace signature,723,100.0,0.0,0.0
+signed-plain,S1 in-place edit,723,100.0,100.0,0.0
+signed-plain,S2 re-encrypt,723,100.0,100.0,0.0
+encrypt-then-sign,bit flip,723,100.0,0.0,0.0
+encrypt-then-sign,strip signature,723,100.0,0.0,0.0
+encrypt-then-sign,replace signature,723,100.0,0.0,0.0
+encrypt-then-sign,S1 in-place edit,723,100.0,100.0,0.0
+encrypt-then-sign,S2 re-encrypt,723,100.0,100.0,0.0
+encrypt-then-MAC+sign,bit flip,723,100.0,0.0,0.0
+encrypt-then-MAC+sign,strip signature,723,100.0,0.0,0.0
+encrypt-then-MAC+sign,replace signature,723,100.0,0.0,0.0
+encrypt-then-MAC+sign,S1 in-place edit,723,100.0,100.0,0.0
+encrypt-then-MAC+sign,S2 re-encrypt,723,100.0,100.0,0.0
+AONT(ciphertext)+sign,bit flip,723,0.0,0.0,0.0
+AONT(ciphertext)+sign,strip signature,723,100.0,0.0,0.0
+AONT(ciphertext)+sign,replace signature,723,100.0,0.0,0.0
+AONT(ciphertext)+sign,S1 in-place edit,723,0.0,0.0,0.0
+AONT(ciphertext)+sign,S2 re-encrypt,723,100.0,100.0,0.0
+seal v1 (signature in mask),bit flip,723,0.0,0.0,0.0
+seal v1 (signature in mask),strip signature,723,0.0,0.0,0.0
+seal v1 (signature in mask),replace signature,723,0.0,0.0,0.0
+seal v1 (signature in mask),S1 in-place edit,723,0.0,0.0,0.0
+seal v1 (signature in mask),S2 re-encrypt,723,100.0,100.0,0.0
+seal v2 (mask + registry gate),bit flip,723,0.0,0.0,0.0
+seal v2 (mask + registry gate),strip signature,723,0.0,0.0,0.0
+seal v2 (mask + registry gate),replace signature,723,0.0,0.0,0.0
+seal v2 (mask + registry gate),S1 in-place edit,723,0.0,0.0,0.0
+seal v2 (mask + registry gate),S2 re-encrypt,723,0.0,0.0,0.0

@@ -1,0 +1,5 @@
+signature,entropy_source,image,raw_bytes,container_bytes,overhead_bytes,seal_ms_median,open_ms_median
+ed25519,os-csprng,512x512x3,786432,789695,3263,9.66,11.46
+ed25519,simulated-qrng,512x512x3,786432,789695,3263,10.24,12.05
+dpf:Falcon-512,os-csprng,512x512x3,786432,790307,3875,9.72,11.71
+ed25519,qiskit-aer (simulated),512x512x3,786432,789711,3279,20.48,11.47

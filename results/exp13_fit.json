@@ -1,0 +1,47 @@
+{
+  "v1_seal_ms": {
+    "fixed_ms": -32.24,
+    "ms_per_megapixel": 53.41,
+    "r2": 0.9614
+  },
+  "v1_open_ms": {
+    "fixed_ms": -14.69,
+    "ms_per_megapixel": 46.88,
+    "r2": 0.9957
+  },
+  "v1_destroy_ms": {
+    "fixed_ms": -17.01,
+    "ms_per_megapixel": 52.4,
+    "r2": 0.996
+  },
+  "v2_seal_ms": {
+    "fixed_ms": -25.85,
+    "ms_per_megapixel": 52.38,
+    "r2": 0.9964
+  },
+  "v2_open_ms": {
+    "fixed_ms": -18.93,
+    "ms_per_megapixel": 53.96,
+    "r2": 0.9966
+  },
+  "v2_destroy_ms": {
+    "fixed_ms": -11.98,
+    "ms_per_megapixel": 62.69,
+    "r2": 0.9896
+  },
+  "v2-single-pass_seal_ms": {
+    "fixed_ms": -20.64,
+    "ms_per_megapixel": 32.04,
+    "r2": 0.9884
+  },
+  "v2-single-pass_open_ms": {
+    "fixed_ms": -27.86,
+    "ms_per_megapixel": 39.68,
+    "r2": 0.9907
+  },
+  "v2-single-pass_destroy_ms": {
+    "fixed_ms": -47.69,
+    "ms_per_megapixel": 56.21,
+    "r2": 0.9732
+  }
+}

@@ -1,0 +1,4 @@
+layers,n,mean_tvd_genuine,mean_tvd_impostor,worst_margin,auc,best_threshold_accuracy_pct,median_threshold
+1,723,0.346,0.8763,-0.0061,1.0,99.93,0.46
+2,723,0.3125,0.6273,-0.1176,0.999,98.48,0.442
+4,723,0.3482,0.4126,-0.1106,0.9633,91.01,0.376

@@ -1,0 +1,2 @@
+photos,manipulated,seal_false_reject,seal_fr_ub95_pct,seal_false_accept,seal_fa_ub95_pct,bitflips,bitflips_missed,bitflip_lax_max_corr,s2_lax_shows_fake,s2_lax_ub95_pct,s1_lax_shows_fake,s2_gate_refused_pct,s2_sig_failed_pct,s2_circuit_failed_pct,opened_without_gate,opened_after_revocation,revoked_lax_max_corr,median_seal_ms,median_open_ms,median_overhead_bytes
+24,264,0,11.735,0,1.128,120,0,0.0085,0,1.128,0,100.0,100.0,100.0,0,0,0.0045,10.855,11.24,18508

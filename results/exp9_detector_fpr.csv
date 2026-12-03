@@ -1,0 +1,3 @@
+dataset,real_frames,fpr_synthetic_pct,fpr_ffpp_trained_pct,face_found_pct
+ffpp,560,12.1,61.6,98.9
+celebdf,1144,7.9,85.1,98.0

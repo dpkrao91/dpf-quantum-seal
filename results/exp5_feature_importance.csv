@@ -1,0 +1,15 @@
+rank,feature_index,feature,importance
+1,1,fft_spectral_slope,0.9803
+2,12,centre_patch_delta,0.0130
+3,13,kurtosis,0.0046
+4,6,gb_residual,0.0008
+5,11,hue_entropy,0.0006
+6,0,gradient_energy,0.0004
+7,3,block4_variance,0.0002
+8,2,block8_variance,0.0000
+9,4,rg_residual,0.0000
+10,5,rb_residual,0.0000
+11,8,local_variance_std,0.0000
+12,9,high_freq_energy,0.0000
+13,7,edge_jaggedness,0.0000
+14,10,saturation_skew,-0.0000

@@ -1,0 +1,6 @@
+algorithm,per_item_gas,batched_gas_total,batch_size_N,batched_gas_amortised,saving_ratio
+RSA,501493,50453,256,197,2545
+ECDSA,433345,50453,256,197,2199
+Dilithium-5,3576437,50453,256,197,18154
+Falcon-512,795353,50453,256,197,4037
+SLH-DSA-128s,5882669,50453,256,197,29861

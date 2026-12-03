@@ -1,0 +1,14 @@
+{
+  "datasets": [
+    "ffpp",
+    "celebdf"
+  ],
+  "test_videos": 426,
+  "ffpp_train_videos": 240,
+  "frames_per_video": 4,
+  "flips_per_frame": 5,
+  "workers": 2,
+  "seconds": 2664,
+  "cache": "/content/drive/MyDrive/DPF_QuantumSeal_datasets/realfakes_cache",
+  "seed": 2026
+}

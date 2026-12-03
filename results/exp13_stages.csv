@@ -1,0 +1,81 @@
+width,height,megapixels,primitive,ms
+128,128,0.016,"SHA3-256 of pixels (digest, mask, asset id)",0.084
+128,128,0.016,SHA3-512 of ciphertext (signed message),0.16
+128,128,0.016,ChaCha20,0.011
+128,128,0.016,perceptual fingerprint,0.046
+128,128,0.016,"circuit build + fingerprint (8 qubits, 4 layers)",0.803
+128,128,0.016,ML-DSA-65 sign,0.776
+128,128,0.016,Ed25519 sign,0.05
+128,128,0.016,copy of the buffer,0.002
+256,256,0.066,"SHA3-256 of pixels (digest, mask, asset id)",0.415
+256,256,0.066,SHA3-512 of ciphertext (signed message),0.775
+256,256,0.066,ChaCha20,0.045
+256,256,0.066,perceptual fingerprint,0.098
+256,256,0.066,"circuit build + fingerprint (8 qubits, 4 layers)",1.138
+256,256,0.066,ML-DSA-65 sign,1.247
+256,256,0.066,Ed25519 sign,0.063
+256,256,0.066,copy of the buffer,0.009
+512,512,0.262,"SHA3-256 of pixels (digest, mask, asset id)",3.118
+512,512,0.262,SHA3-512 of ciphertext (signed message),4.042
+512,512,0.262,ChaCha20,0.212
+512,512,0.262,perceptual fingerprint,0.173
+512,512,0.262,"circuit build + fingerprint (8 qubits, 4 layers)",0.927
+512,512,0.262,ML-DSA-65 sign,0.795
+512,512,0.262,Ed25519 sign,0.059
+512,512,0.262,copy of the buffer,0.064
+1024,1024,1.049,"SHA3-256 of pixels (digest, mask, asset id)",6.661
+1024,1024,1.049,SHA3-512 of ciphertext (signed message),12.676
+1024,1024,1.049,ChaCha20,0.974
+1024,1024,1.049,perceptual fingerprint,0.728
+1024,1024,1.049,"circuit build + fingerprint (8 qubits, 4 layers)",1.047
+1024,1024,1.049,ML-DSA-65 sign,0.954
+1024,1024,1.049,Ed25519 sign,0.064
+1024,1024,1.049,copy of the buffer,0.537
+1280,720,0.922,"SHA3-256 of pixels (digest, mask, asset id)",5.329
+1280,720,0.922,SHA3-512 of ciphertext (signed message),9.852
+1280,720,0.922,ChaCha20,0.637
+1280,720,0.922,perceptual fingerprint,1.341
+1280,720,0.922,"circuit build + fingerprint (8 qubits, 4 layers)",0.881
+1280,720,0.922,ML-DSA-65 sign,1.114
+1280,720,0.922,Ed25519 sign,0.056
+1280,720,0.922,copy of the buffer,0.415
+1920,1080,2.074,"SHA3-256 of pixels (digest, mask, asset id)",13.49
+1920,1080,2.074,SHA3-512 of ciphertext (signed message),24.339
+1920,1080,2.074,ChaCha20,1.758
+1920,1080,2.074,perceptual fingerprint,3.37
+1920,1080,2.074,"circuit build + fingerprint (8 qubits, 4 layers)",1.021
+1920,1080,2.074,ML-DSA-65 sign,0.627
+1920,1080,2.074,Ed25519 sign,0.062
+1920,1080,2.074,copy of the buffer,1.095
+2048,2048,4.194,"SHA3-256 of pixels (digest, mask, asset id)",27.632
+2048,2048,4.194,SHA3-512 of ciphertext (signed message),51.3
+2048,2048,4.194,ChaCha20,3.218
+2048,2048,4.194,perceptual fingerprint,2.548
+2048,2048,4.194,"circuit build + fingerprint (8 qubits, 4 layers)",1.256
+2048,2048,4.194,ML-DSA-65 sign,1.241
+2048,2048,4.194,Ed25519 sign,0.063
+2048,2048,4.194,copy of the buffer,2.728
+3840,2160,8.294,"SHA3-256 of pixels (digest, mask, asset id)",53.492
+3840,2160,8.294,SHA3-512 of ciphertext (signed message),126.725
+3840,2160,8.294,ChaCha20,7.264
+3840,2160,8.294,perceptual fingerprint,14.297
+3840,2160,8.294,"circuit build + fingerprint (8 qubits, 4 layers)",0.942
+3840,2160,8.294,ML-DSA-65 sign,0.52
+3840,2160,8.294,Ed25519 sign,0.053
+3840,2160,8.294,copy of the buffer,6.036
+6000,4000,24.0,"SHA3-256 of pixels (digest, mask, asset id)",164.803
+6000,4000,24.0,SHA3-512 of ciphertext (signed message),354.117
+6000,4000,24.0,ChaCha20,51.311
+6000,4000,24.0,perceptual fingerprint,52.994
+6000,4000,24.0,"circuit build + fingerprint (8 qubits, 4 layers)",0.908
+6000,4000,24.0,ML-DSA-65 sign,0.491
+6000,4000,24.0,Ed25519 sign,0.07
+6000,4000,24.0,copy of the buffer,127.9
+7680,4320,33.178,"SHA3-256 of pixels (digest, mask, asset id)",170.781
+7680,4320,33.178,SHA3-512 of ciphertext (signed message),401.69
+7680,4320,33.178,ChaCha20,51.054
+7680,4320,33.178,perceptual fingerprint,79.245
+7680,4320,33.178,"circuit build + fingerprint (8 qubits, 4 layers)",1.191
+7680,4320,33.178,ML-DSA-65 sign,1.265
+7680,4320,33.178,Ed25519 sign,0.098
+7680,4320,33.178,copy of the buffer,74.979

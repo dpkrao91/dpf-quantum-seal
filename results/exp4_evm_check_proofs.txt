@@ -1,0 +1,4 @@
+proofs_verified=4/4
+bogus_leaf_accepted=false
+solc=0.8.20+commit.a1b79de6.Emscripten.clang
+evm=ganache-shanghai

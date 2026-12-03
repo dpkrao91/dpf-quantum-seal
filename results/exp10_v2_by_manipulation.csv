@@ -1,0 +1,12 @@
+manipulation,n,seal_destroyed_pct,s2_lax_shows_fake_pct,median_phash_dist,p95_phash_dist
+face_swap,723,100.0,0.0,22.0,44.0
+copy_move,723,100.0,0.0,28.0,46.0
+inpaint_removal,723,100.0,0.0,4.0,16.0
+splice_hard,723,100.0,0.0,28.0,54.0
+blur_retouch,723,100.0,0.0,0.0,2.0
+colour_grade,723,100.0,0.0,4.0,8.0
+jpeg_q90,723,100.0,0.0,0.0,2.0
+resample_x0.5,723,100.0,0.0,0.0,2.0
+noise_s2,723,100.0,0.0,0.0,2.0
+crop_rescale,723,100.0,0.0,74.0,96.0
+one_pixel,723,100.0,0.0,0.0,0.0

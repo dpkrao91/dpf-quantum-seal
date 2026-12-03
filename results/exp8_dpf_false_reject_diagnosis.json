@@ -1,0 +1,10 @@
+{
+  "what": "Untouched published DPF files that fail Pipeline.verify (provenance not confirmed)",
+  "photos_affected_in_exp8": 37,
+  "cause": "Watermark payload does not read back bit-exactly on some real photos (BER 0.0002-0.0016 on clean files); Algorithm 1 requires the extracted signature to equal the registered one. Contributing: embed() truncates float->uint8 instead of rounding, clipping at 0/255, and the extractor recomputes the SVD-scaled QIM step from the watermarked image.",
+  "retest_trials": 111,
+  "retest_design": "the 37 affected photos x 3 fresh publish/verify cycles",
+  "failures_current_embed_truncate": 99,
+  "failures_with_rounding_fix": 61,
+  "recommended_fix": "In verify(), accept provenance when lookup_asset(asset_hash) finds a record and the creator signature verifies over record.media_hash; treat the extracted watermark signature as an optional cross-check (attribution), not a gate. Additionally round instead of truncating in embed()."
+}

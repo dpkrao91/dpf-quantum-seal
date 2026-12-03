@@ -1,0 +1,10 @@
+attack,trials,destroyed_by_viewer_pct,naive_decode_mean_abs_corr,naive_decode_mean_psnr_db,naive_decode_exact_pct
+1-bit flip: header,200,100.0,0.0006,6.98,0.0
+1-bit flip: ciphertext,200,100.0,0.0009,10.11,0.0
+1-bit flip: key_package,200,100.0,0.0008,10.11,0.0
+1-bit flip: kcv,200,100.0,0.0009,10.11,0.0
+1-bit flip: signature,200,100.0,0.001,10.11,0.0
+pixel edit + re-seal by untrusted key,5,100.0,0.9663,30.28,0.0
+ciphertext splice from another seal,5,100.0,0.001,10.11,0.0
+truncation (last 64 bytes),5,100.0,0.0,0.0,0.0
+no tamper (control),5,0.0,1.0,inf,100.0
